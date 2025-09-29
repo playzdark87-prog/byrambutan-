@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For You ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background: #f8f9fb;
+      color: #222;
+    }
+    header {
+      background: #ff6b81;
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+    .container {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    }
+    .project-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .project-meta {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 1.5rem;
+    }
+    .project-image {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+    }
+    .message {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      white-space: pre-line;
+      margin-bottom: 1.5rem;
+    }
+    .actions {
+      display: flex;
+      gap: 12px;
+    }
+    .btn {
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      transition: transform .15s;
+    }
+    .btn:hover { transform: scale(1.05); }
+    .btn-primary { background: #ff6b81; color: white; }
+    .btn-secondary { background: #eee; color: #222; }
+  </style>
+</head>
+<body>
+  <header>My Project for You ❤️</header>
+  <main class="container">
+    <div class="project-title">I'm Sorry</div>
+    <div class="project-meta">Created by: Me • Shared with: You</div>
+    <img src="https://source.unsplash.com/800x400/?love,heart" alt="Love" class="project-image">
+    <div class="message">
+      Hi Love,  
+      I know I made mistakes and I hurt you.  
+      This page is my way of saying sorry.  
+      I hope we can heal, forgive, and start again.  
+      You mean so much to me. ❤️
+    </div>
+    <div class="actions">
+      <button class="btn btn-primary" onclick="alert('Thank you for forgiving me ❤️')">Forgive Me</button>
+      <button class="btn btn-secondary" onclick="alert('I will never give up on us 💕')">Remind Me</button>
+    </div>
+  </main>
+</body>
+</html>
